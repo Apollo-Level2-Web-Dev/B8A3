@@ -16,13 +16,14 @@ Verify each link in incognito mode to confirm that it is publicly accessible. En
 ## Prepare your repository
 
 - In `README.md`, briefly explain EventHive, describe the table relationships.
-- In `queries.sql`, place your four SQL queries in order. Label each with a comment such as `-- Query 1`.
-- Use the table and column names in the [assignment](README.md).
+- In `queries.sql`, place your four SQL queries in order. Label each with a comment such as `-- Query 1`, `-- Query 2`, `-- Query 3`, `-- Query 4`.
 - Check your results against [the sample outputs](QUERY.md). Use the specified column aliases and sorting rules. Column names must match the expected output exactly, word for word, or that query receives zero marks.
 
 ## Record your viva
 
 Turn on your camera and keep your face visible throughout each answer. **Do not share your screen.** Check your audio, say the question number, and answer in your own words.
+
+If you cannot show your face on video for religious reasons, raise this in a support session before you record your viva.
 
 > **Each answer must last 2–4 minutes. An answer shorter than 2:00 or longer than 4:00 receives zero marks for that question only.**
 

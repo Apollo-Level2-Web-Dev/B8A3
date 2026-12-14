@@ -133,7 +133,7 @@ See the [submission guide](SUBMISSION.md) for the required files and links.
 
 | Maximum marks | Submission date (inclusive) |
 |---:|---|
-| 60 | Sunday, December 20, 2026 |
-| 50 | Monday, December 21, 2026 |
-| 30 | Sunday, January 10, 2027 |
+| 60 | Sunday, December 20, 2026 (11:59 PM) |
+| 50 | Monday, December 21, 2026 (11:59 PM) |
+| 30 | Sunday, January 10, 2027 (11:59 PM) |
 
