@@ -54,9 +54,9 @@ ORDER BY b.published_year ASC, b.id ASC;
 -- HAVING then keeps only the groups with more than two returned loans.
 -- Grouping by book ID keeps two books with the same title separate.
 SELECT
-    b.id           AS book_id,
-    b.title        AS title,
-    COUNT(l.id)    AS returned_loans,
+    b.id             AS book_id,
+    b.title          AS title,
+    COUNT(l.id)      AS returned_loans,
     SUM(l.total_fee) AS fees_earned
 FROM books AS b
 INNER JOIN loans AS l ON l.book_id = b.id
