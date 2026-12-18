@@ -1,6 +1,6 @@
 # B8A3 · Sample data and expected query results
 
-[Assignment requirements](README.md) · [Submission guide](SUBMISSION.md)
+[Assignment requirements](README.md) · [Submission guide](SUBMISSION-GUIDE.md)
 
 
 Use this dataset to check your four PostgreSQL queries. The input tables show the fields used in the exercise. The optional SQL below also supplies event descriptions and dummy password hashes. The database fills in the timestamps.

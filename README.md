@@ -2,7 +2,7 @@
 
 **Batch 8 · Assignment 3 · PostgreSQL**
 
-[Sample data and expected results](QUERY.md) · [Submission guide](SUBMISSION.md)
+[Sample data and expected results](QUERY.md) · [Submission guide](SUBMISSION-GUIDE.md)
 
 ## Overview and objectives
 
@@ -127,7 +127,7 @@ Use `WHERE`, `GROUP BY`, `HAVING`, `COUNT`, and `SUM`.
 | Viva video | Clear, accurate answers | 30% | 18 |
 | **Total** | | **100%** | **60** |
 
-See the [submission guide](SUBMISSION.md) for the required files and links.
+See the [submission guide](SUBMISSION-GUIDE.md) for the required files and links.
 
 ## Submission deadlines
 
